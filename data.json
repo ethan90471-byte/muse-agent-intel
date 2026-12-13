@@ -46,14 +46,19 @@
       "trigger": "手動按 Ctrl+Enter 立即送出訊息，或在 /settings 選擇 quiet verbose-output",
       "commentary": "對長任務與多代理使用者而言，恢復能力與核准治理比介面小改版更重要。限制是屬官方更新清單，摘要未提供效能數字或實際案例，且需注意 plugin 切換方式已變更。",
       "difficulty": "中",
-      "evidence": "中",
+      "evidence": "高",
       "popularity": null,
       "source_url": "https://dev.meta.ai/docs/muse-code/changelog",
       "source_platform": "dev.meta.ai",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-12-08",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "官方 changelog December 8, 2026 條目（Ctrl+Enter 更新）",
+      "evidence_note": "官方 changelog 一手發布更新內容本身",
+      "age_days": 5,
+      "is_stale": false
     },
     {
       "id": 30,
@@ -76,9 +81,14 @@
       "source_url": "https://github.com/webmint/AIDevTeamForge",
       "source_platform": "github.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-03-10",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "repo_created",
+      "date_note": "GitHub repo 建立日 2026-03-10，非文章發布日；收錄時已超過 90 天",
+      "evidence_note": "模板本身可查核（核准門檻與自動檢查設計具體），但無實際專案成效",
+      "age_days": 278,
+      "is_stale": true
     },
     {
       "id": 29,
@@ -97,14 +107,19 @@
       "trigger": "以已標籤的 GitHub issue 作為輸入；摘要未明言自動觸發時機",
       "commentary": "以確定性程式控制流程、由專門代理分工執行，是降低多代理流程失控風險的可借鏡設計。限制是摘要未提供成功率、成本或人工介入比例。",
       "difficulty": "中",
-      "evidence": "中",
+      "evidence": "低",
       "popularity": null,
       "source_url": "https://github.com/cbeeswax/software-factory",
       "source_platform": "github.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-11-24",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "repo_created",
+      "date_note": "GitHub repo 建立日 2026-11-24，非文章發布日",
+      "evidence_note": "專案自介說明流程，未附成功率、成本或人工介入比例",
+      "age_days": 19,
+      "is_stale": false
     },
     {
       "id": 28,
@@ -118,14 +133,19 @@
       "trigger": "原貼文未提供",
       "commentary": "以實際帳單與失敗經驗校正示範敘事很有價值。限制是摘要截斷其餘六列，無法從現有內容判斷每個案例的具體做法。",
       "difficulty": "高",
-      "evidence": "中",
+      "evidence": "高",
       "popularity": null,
       "source_url": "https://builderdecade.com/posts/ai-agent-examples/",
       "source_platform": "builderdecade.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-12-09",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "builderdecade.com Published 2026-12-09",
+      "evidence_note": "七個實際運行部署的真實月成本與失敗經驗，數字來自實際付費操作者",
+      "age_days": 4,
+      "is_stale": false
     },
     {
       "id": 27,
@@ -148,7 +168,12 @@
       "source_account": null,
       "source_date": null,
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "not_provided",
+      "date_note": "PDF 只給案例期間 2026-02-18 至 2026-03-26，無發布日期",
+      "evidence_note": "案件量、成本與 SLA 數字完整，但屬廠商案例研究，故中而非高",
+      "age_days": null,
+      "is_stale": false
     },
     {
       "id": 26,
@@ -167,9 +192,14 @@
       "source_url": "https://aiagentsblog.com/blog/agents-in-production-four-real-world-case-studies/",
       "source_platform": "aiagentsblog.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-03-09",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "文章首行 Mar 9, 2026；收錄時已超過 90 天，標示舊文",
+      "evidence_note": "生產環境案例附指標（如 Tier-1 70% 免人工），但屬二手整理且為舊文",
+      "age_days": 279,
+      "is_stale": true
     },
     {
       "id": 25,
@@ -185,14 +215,19 @@
       "trigger": "手動交付目標，或以排程定期執行搜尋與摘要",
       "commentary": "值得借鏡的是把一次性搜尋改成可重複交付的排程任務。限制是摘要只完整呈現部分案例，且航班預訂等不可逆步驟仍應在執行前核准。",
       "difficulty": "低",
-      "evidence": "中",
+      "evidence": "低",
       "popularity": null,
       "source_url": "https://www.useofmuse.com/guides/muse-for-recurring-tasks/",
       "source_platform": "www.useofmuse.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-12-09",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "useofmuse.com Published 2026-12-09",
+      "evidence_note": "案例彙整指南，未附各案例原始成果截圖或數字",
+      "age_days": 4,
+      "is_stale": false
     },
     {
       "id": 24,
@@ -208,14 +243,19 @@
       "trigger": "定期或背景持續執行；涉及金錢、訊息、預約等不可逆步驟時需人工核准",
       "commentary": "「定期任務＋必要脈絡＋不可逆操作核准」的模式清楚且容易遷移。限制是它屬於案例彙整指南，摘要未附各案例的原始成果或數字，不能視為完整實證。",
       "difficulty": "低",
-      "evidence": "中",
+      "evidence": "低",
       "popularity": null,
       "source_url": "https://agentist.8cast.io/2026-09-26",
       "source_platform": "agentist.8cast.io",
       "source_account": null,
       "source_date": "2026-09-26",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "指南頁日期 2026-09-26",
+      "evidence_note": "案例彙整指南，未附各案例原始成果或數字",
+      "age_days": 78,
+      "is_stale": false
     },
     {
       "id": 23,
@@ -231,14 +271,19 @@
       "trigger": "手動要求 Muse Code 使用 workflow，並描述希望如何分工",
       "commentary": "適合平行審計多個子系統、比較實作方案、跨來源研究查證與拆分遷移工作。官方也提醒小型修改、簡短說明或高度耦合的變更應保留在主代理處理；摘要未提供成本或實際專案成果。",
       "difficulty": "中",
-      "evidence": "中",
+      "evidence": "低",
       "popularity": null,
       "source_url": "https://dev.meta.ai/docs/muse-code/workflows",
       "source_platform": "dev.meta.ai",
       "source_account": null,
       "source_date": null,
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "not_provided",
+      "date_note": "官方文件頁無發布日期欄位",
+      "evidence_note": "官方文件說明功能與範例，未附實際專案成果",
+      "age_days": null,
+      "is_stale": false
     },
     {
       "id": 22,
@@ -262,9 +307,14 @@
       "source_url": "https://note.com/hoshiyomi_akari7/n/na0c1b2242413",
       "source_platform": "note.com",
       "source_account": null,
-      "source_date": null,
+      "source_date": "2026-12-05",
       "collected_date": "2026-12-13",
-      "origin": "refresh"
+      "origin": "refresh",
+      "date_kind": "published",
+      "date_note": "note.com Published 2026-12-05（2026-12-07 更新）",
+      "evidence_note": "本人一個月實際使用並附設定步驟，但無量化成果，故中而非高",
+      "age_days": 8,
+      "is_stale": false
     },
     {
       "id": 21,
@@ -285,7 +335,12 @@
       "source_account": null,
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 20,
@@ -306,7 +361,12 @@
       "source_account": null,
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 19,
@@ -327,7 +387,12 @@
       "source_account": null,
       "source_date": "2026-12-08",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 4,
+      "is_stale": false
     },
     {
       "id": 18,
@@ -348,7 +413,12 @@
       "source_account": null,
       "source_date": "2026-12-12",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 0,
+      "is_stale": false
     },
     {
       "id": 17,
@@ -369,7 +439,12 @@
       "source_account": null,
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 16,
@@ -390,7 +465,12 @@
       "source_account": null,
       "source_date": "2026-12-09",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 3,
+      "is_stale": false
     },
     {
       "id": 15,
@@ -411,7 +491,12 @@
       "source_account": null,
       "source_date": "2026-12-12",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 0,
+      "is_stale": false
     },
     {
       "id": 14,
@@ -432,7 +517,12 @@
       "source_account": null,
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     },
     {
       "id": 13,
@@ -453,7 +543,12 @@
       "source_account": null,
       "source_date": "2026-12-07",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 5,
+      "is_stale": false
     },
     {
       "id": 12,
@@ -474,7 +569,12 @@
       "source_account": null,
       "source_date": "2026-12-12",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 0,
+      "is_stale": false
     },
     {
       "id": 11,
@@ -495,7 +595,12 @@
       "source_account": null,
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 10,
@@ -516,7 +621,12 @@
       "source_account": null,
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "manual"
+      "origin": "manual",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     },
     {
       "id": 9,
@@ -541,7 +651,12 @@
       "source_account": "@yumin.mu",
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 8,
@@ -567,7 +682,12 @@
       "source_account": "@danm0924",
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     },
     {
       "id": 7,
@@ -592,7 +712,12 @@
       "source_account": "@amay077",
       "source_date": "2026-12-06",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 6,
+      "is_stale": false
     },
     {
       "id": 6,
@@ -619,7 +744,12 @@
       "source_account": "@jackwillmottai",
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     },
     {
       "id": 5,
@@ -643,7 +773,12 @@
       "source_account": "@amandasabreah",
       "source_date": "2026-11-05",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 37,
+      "is_stale": false
     },
     {
       "id": 4,
@@ -668,7 +803,12 @@
       "source_account": "@imsky.tw",
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     },
     {
       "id": 3,
@@ -695,7 +835,12 @@
       "source_account": "@techstarterweb",
       "source_date": "2026-12-11",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 1,
+      "is_stale": false
     },
     {
       "id": 2,
@@ -719,7 +864,12 @@
       "source_account": "@careeseeats",
       "source_date": "2026-10-12",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 61,
+      "is_stale": false
     },
     {
       "id": 1,
@@ -746,7 +896,13 @@
       "source_account": "@joemanweng",
       "source_date": "2026-12-10",
       "collected_date": "2026-12-12",
-      "origin": "seed"
+      "origin": "seed",
+      "date_kind": "published",
+      "date_note": "",
+      "evidence_note": "",
+      "age_days": 2,
+      "is_stale": false
     }
-  ]
+  ],
+  "quality_rules": "發布日期缺失明示原來源未提供；GitHub 標示 repo 建立日；發布超過 90 天標示舊文且每日更新不再收錄；證據等級逐條分級並附依據"
 }
